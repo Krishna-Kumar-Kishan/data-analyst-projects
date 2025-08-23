@@ -60,7 +60,7 @@ This project is licensed under the MIT License
 
 ## Acknowledgments
 The dataset was provided by [Kaggle].
-Feel free to modify any section to better or add any additional details you think are important for contact email:akashsuklabaidya780@gamil.com
+Feel free to modify any section to better or add any additional details you think are important for contact email:krishnakumar30082004@gamil.com
 
 
 
